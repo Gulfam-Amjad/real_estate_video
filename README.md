@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🏠 PropReel — Real Estate Video Generator
 
 Turn 5–30 property photos into a professional showcase video in minutes.
@@ -37,73 +38,37 @@ brew install ffmpeg
 
 **Linux (Ubuntu/Debian):**
 ```bash
-sudo apt install ffmpeg
+# real_estate_video
+
+Real estate video generator built with Streamlit.
+
+## Quick Start
+
+1. Install dependencies:
+
+```bash
+pip install -r requirements.txt
 ```
 
----
+2. Install ffmpeg if it is not already available on your system.
 
-### Step 3 — Run the app
+3. Run the app:
 
 ```bash
 streamlit run app.py
 ```
 
-Your browser will open automatically at:
-```
-http://localhost:8501
-```
+## Project Structure
 
----
+- `app.py` - Streamlit app entry point
+- `core/` - audio, effects, overlays, transitions, and video building helpers
+- `assets/music/` - background music assets
+- `requirements.txt` - Python dependencies
 
-## 📁 Project Structure
+## Notes
 
-```
-real_estate_video/
-│
-├── app.py                    ← Main Streamlit UI (run this)
-├── requirements.txt          ← All dependencies
-├── README.md                 ← This file
-│
-└── core/
-    ├── effects.py            ← Zoom/pan effect generators
-    ├── transitions.py        ← Crossfade between images
-    ├── text_overlay.py       ← Intro card, outro card, watermark, captions
-    ├── audio.py              ← Background music mixing
-    └── video_builder.py      ← Master pipeline (assembles everything)
-```
-
----
-
-## 🎬 Features
-
-| Feature | Details |
-|---|---|
-| Multi-image upload | Up to 30 images, drag & drop |
-| 9 cinematic effects | zoom_in, zoom_out, pan_right, pan_left, pan_up, pan_down, zoom_in_pan_right, zoom_out_pan_left, pulse |
-| Auto effect assignment | Different effect on each image automatically |
-| Manual effect picker | Choose exactly which effect for which image |
-| Smooth crossfades | Ease-in-out transitions between every image |
-| Intro card | Property title, price, bedrooms, bathrooms, area, location |
-| Outro card | Agent name, agency, phone, tagline, logo |
-| Watermark | Agent/agency name burned into every frame |
-| Per-image captions | "Living Room", "Master Bedroom" etc. |
-| Background music | Upload any MP3/WAV/OGG — auto loops/trims |
-| 4 export formats | YouTube (16:9), Instagram Reels (9:16), Post (1:1), Classic (4:3) |
-| Adjustable FPS | 15 / 24 / 30 / 60 |
-| Download button | One click to save the final MP4 |
-
----
-
-## 🎵 Where to Get Free Music
-
-- **Pixabay Music** — https://pixabay.com/music (no attribution required)
-- **YouTube Audio Library** — https://studio.youtube.com/channel/UC/music (free to use)
-- **Mixkit** — https://mixkit.co/free-stock-music
-
-Download any track as MP3, then upload it in the sidebar.
-
----
-
+- The app expects ffmpeg to be installed for final video export.
+- Add your own property photos and branding assets through the UI.
 ## 🔧 Troubleshooting
 
 **"No module named moviepy"**
@@ -130,3 +95,6 @@ Download any track as MP3, then upload it in the sidebar.
 ---
 
 Built with ❤️ using Streamlit · Pillow · MoviePy · imageio · NumPy
+=======
+# real_estate_video
+>>>>>>> origin/main
